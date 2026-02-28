@@ -6,7 +6,7 @@ from bot.loader import dp, bot
 from bot.database.services import init_db
 from bot.handlers.users import start, ad_creation, my_ads
 from bot.handlers.admins import admin_panel, statistics, tariffs
-from bot.utils.scheduler import setup_scheduler
+# from bot.utils.scheduler import setup_scheduler
 
 # Configure logging
 logging.basicConfig(level=logging.INFO)
@@ -16,7 +16,7 @@ async def main():
     await init_db()
     
     # Setup Scheduler
-    setup_scheduler(bot)
+    # setup_scheduler(bot)
     
     # Register Handlers
     dp.include_router(start.router)
